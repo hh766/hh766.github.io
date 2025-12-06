@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小杨同学 - CSDN个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        /* 顶部导航栏 */
+        .header {
+            height: 50px;
+            background-color: #ffffff;
+            border-bottom:: 1px solid #e5e5e5;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .header .logo {
+            color: #fb7299;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .header .nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+        /* 主体容器 */
+        .container {
+            width: 1200px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+        /* 左侧个人信息区 */
+        .left-side {
+            width: 30%;
+        }
+        .user-card {
+            border: 1px solid #e5e5e5;
+            border-radius: 4px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #eee;
+        }
+        .user-name {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .user-meta {
+            font-size: 12px;
+            color: #999;
+            margin-top: 5px;
+            line-height: 1.5;
+        }
+        /* 个人成就区 */
+        .achievement {
+            border: 1px solid #e5e5e5;
+            border-radius: 4px;
+            padding: 15px;
+        }
+        .achievement h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .achievement-item {
+            font-size: 12px;
+            color: #666;
+            margin: 8px 0;
+        }
+        /* 右侧博文列表区 */
+        .right-side {
+            width: 70%;
+        }
+        .article-list {
+            border: 1px solid #e5e5e5;
+            border-radius: 4px;
+            padding: 20px;
+        }
+        .article-list h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+            border-bottom: 1px solid #e5e5e5;
+            padding-bottom: 10px;
+        }
+        .article-list h3 span {
+            color: #666;
+            font-weight: normal;
+            font-size: 14px;
+        }
+        .article-item {
+            margin: 15px 0;
+        }
+        .article-item a {
+            text-decoration: none;
+            color: #1e80ff;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .article-item .meta {
+            font-size: 12px;
+            color: #999;
+            margin-top: 5px;
+        }
+        .original-tag {
+            background-color: #fb7299;
+            color: #fff;
+            font-size: 10px;
+            padding: 2px 4px;
+            border-radius: 2px;
+            margin-right: 5px;
+        }
+        /* 底部 */
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <div class="header">
+        <div class="logo">CSDN</div>
+        <div class="nav">
+            <a href="#">博客</a>
+            <a href="#">下载</a>
+            <a href="#">学习</a>
+            <a href="#">社区</a>
+            <a href="#">GitCode</a>
+        </div>
+    </div>
+
+    <!-- 主体内容 -->
+    <div class="container">
+        <!-- 左侧 -->
+        <div class="left-side">
+            <!-- 个人信息卡片 -->
+            <div class="user-card">
+                <div class="user-info">
+                    <div class="avatar"></div>
+                    <div>
+                        <div class="user-name">小伟同学</div>
+                        <div class="user-meta">
+                            7,563 总访问量 | 7 原创 | 1 粉丝 | 17 关注<br>
+                            IP属地: 河北省 | 加入CSDN时间: 2017-12-16<br>
+                            个人简介: 不那么程序的程序媛
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 个人成就 -->
+            <div class="achievement">
+                <h3>个人成就</h3>
+                <div class="achievement-item">获得 0 次点赞</div>
+                <div class="achievement-item">内容获得 0 次评论</div>
+                <div class="achievement-item">获得 7 次收藏</div>
+                <div class="achievement-item">博客总排名 988,888 名</div>
+                
+                <h3 style="margin-top:15px;">原力等级</h3>
+                <div class="achievement-item">原力等级：-1 | 原力分：0 | 本月获得：0</div>
+                
+                <h3 style="margin-top:15px;">擅长领域</h3>
+                <div class="achievement-item">node.js</div>
+                <div class="achievement-item">网络与通信</div>
+                <div class="achievement-item">https</div>
+            </div>
+        </div>
+
+        <!-- 右侧 -->
+        <div class="right-side">
+            <div class="article-list">
+                <h3>最近 <span>文章7 | 专栏3</span></h3>
+                
+                <div class="article-item">
+                    <a href="article.html">Vue.js基本指令v-text, v-html</a>
+                    <div class="meta"><span class="original-tag">原创</span> 博文更新于2019.06.13</div>
+                </div>
+                <div class="article-item">
+                    <a href="article.html">Vue.js基础 v-on实例</a>
+                    <div class="meta"><span class="original-tag">原创</span> 博文更新于2019.06.13</div>
+                </div>
+                <div class="article-item">
+                    <a href="article.html">Vue.js v-on指令的事件修饰符</a>
+                    <div class="meta"><span class="original-tag">原创</span> 博文更新于2019.06.13</div>
+                </div>
+                <div class="article-item">
+                    <a href="article.html">JavaScript的三种引入方式</a>
+                    <div class="meta"><span class="original-tag">原创</span> 博文更新于2018.12.07</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer">
+        公安备案号11010502030143 京ICP备19004658号 京网文[2020]1039-165号<br>
+        关于我们 | 招贤纳士 | 商务合作
+    </div>
+</body>
+</html>
